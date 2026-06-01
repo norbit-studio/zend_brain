@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <title>Privacy Policy — ZenBrain</title>
+  <meta name="description" content="Privacy Policy for the ZenBrain brain-training mini-game app. ZenBrain is local-first and does not collect personal data.">
+  <style>
+    :root {
+      --navy: #0B1D3A;
+      --navy-mid: #1A3560;
+      --blue: #0077CC;
+      --orange: #FF6B2B;
+      --bg: #F0F4FF;
+      --surface: #FFFFFF;
+      --text: #0B1D3A;
+      --text-secondary: #3D5280;
+      --border: #C2CEEA;
+      --radius: 16px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .header {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    .logo-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .logo-mark svg { display: block; }
+
+    .logo-text {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .logo-text .accent { color: var(--orange); }
+
+    .header h1 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .header .updated {
+      font-size: 13px;
+      opacity: 0.6;
+      letter-spacing: 0.02em;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .intro-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 32px;
+      box-shadow: 0 4px 20px rgba(11, 29, 58, 0.06);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(0, 168, 84, 0.12);
+      color: #00803F;
+      border: 1px solid rgba(0, 168, 84, 0.3);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .intro-card p { color: var(--text-secondary); }
+
+    h2 {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 36px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 22px 0 8px;
+    }
+
+    p { margin-bottom: 14px; color: var(--text-secondary); }
+
+    ul { margin: 0 0 16px 0; padding-left: 22px; }
+    li { margin-bottom: 8px; color: var(--text-secondary); }
+
+    strong { color: var(--text); font-weight: 600; }
+
+    a { color: var(--blue); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+
+    .highlight {
+      background: rgba(255, 107, 43, 0.08);
+      border-left: 3px solid var(--orange);
+      border-radius: 0 10px 10px 0;
+      padding: 14px 18px;
+      margin: 18px 0;
+    }
+    .highlight p { margin-bottom: 0; color: var(--text); }
+
+    .future-note {
+      background: rgba(0, 119, 204, 0.06);
+      border: 1px dashed rgba(0, 119, 204, 0.4);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+    .future-note p { margin-bottom: 0; }
+    .future-note .label {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--blue);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+    }
+    th {
+      background: var(--bg);
+      font-weight: 700;
+      color: var(--navy);
+    }
+    td { color: var(--text-secondary); }
+
+    .footer {
+      text-align: center;
+      padding: 32px 24px;
+      color: var(--text-secondary);
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-top: 24px;
+    }
+
+    @media (max-width: 600px) {
+      .header { padding: 36px 20px 28px; }
+      .container { padding: 28px 18px 60px; }
+      .logo-text { font-size: 24px; }
+      h2 { font-size: 17px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo-mark">
+      <svg width="44" height="44" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="72" height="72" rx="18" fill="#0B1D3A"/>
+        <path d="M30 24 C24 21 18 25 18 33 C18 39 22 43 28 43" stroke="#0077CC" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path d="M42 24 C48 21 54 25 54 33 C54 39 50 43 44 43" stroke="#FF6B2B" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path d="M36 30 L40 40 L50 44 L40 48 L36 58 L32 48 L22 44 L32 40 Z" fill="#FFD23F" stroke="#0B1D3A" stroke-width="1.5"/>
+      </svg>
+      <span class="logo-text">Zen<span class="accent">Brain</span></span>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: June 1, 2026</p>
+  </header>
+
+  <main class="container">
+
+    <div class="intro-card">
+      <span class="badge">🔒 Local-first · No data collection</span>
+      <p>ZenBrain ("the App", "we", "us", or "our") is a casual brain-training mini-game.
+      We built ZenBrain with privacy in mind. This Privacy Policy explains what information
+      the App does and does not handle, how your information is stored, and your rights.
+      By using ZenBrain, you agree to the practices described in this policy.</p>
+    </div>
+
+    <h2>1. Summary</h2>
+    <div class="highlight">
+      <p><strong>ZenBrain does not collect, transmit, sell, or share any personal data.</strong>
+      All of your information — including your nickname, language preference, game scores,
+      progress, and play history — is stored only on your own device. Nothing leaves your phone.</p>
+    </div>
+
+    <h2>2. Information We Handle</h2>
+
+    <h3>2.1 Information stored locally on your device</h3>
+    <p>To make the App work, ZenBrain saves the following data <strong>only on your device</strong>,
+    using your device's local storage. We never have access to it:</p>
+    <ul>
+      <li><strong>Profile preferences</strong> — an optional nickname you choose, your selected language (English, Vietnamese, Japanese, or Hindi), and an optional age group.</li>
+      <li><strong>Game progress and scores</strong> — your best scores, levels completed, daily streaks, and session history.</li>
+      <li><strong>App settings</strong> — your in-app preferences such as theme or sound options.</li>
+    </ul>
+    <p>This information stays on your device and is removed when you uninstall the App or
+    clear its data. We cannot read, retrieve, or restore it.</p>
+
+    <h3>2.2 Information we do NOT collect</h3>
+    <p>ZenBrain does <strong>not</strong> collect any of the following:</p>
+    <ul>
+      <li>Personally identifiable information (real name, email, phone number, address)</li>
+      <li>Precise or approximate location</li>
+      <li>Contacts, photos, files, or other content on your device</li>
+      <li>Device identifiers used for tracking or advertising</li>
+      <li>Usage analytics or behavioral data</li>
+    </ul>
+
+    <h2>3. Permissions</h2>
+    <p>ZenBrain requests only the minimum permissions required to function. The current
+    version of the App does not require internet access, location, camera, microphone,
+    contacts, or storage permissions beyond its own local app data.</p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>ZenBrain is suitable for general audiences and may be used by children.
+    Because the App does not collect personal information from anyone, it does not
+    knowingly collect personal information from children. We comply with applicable
+    children's privacy laws, including the Children's Online Privacy Protection Act
+    (COPPA) in the United States and the General Data Protection Regulation (GDPR) in
+    the European Union. The optional age group selection is stored only on the device
+    and is used solely to tailor the in-app experience — it is never transmitted to us
+    or any third party.</p>
+
+    <h2>5. Data Security</h2>
+    <p>Because your data never leaves your device, it is protected by your device's own
+    security features (such as your screen lock and operating system protections).
+    We recommend keeping your device's operating system up to date and using a secure
+    lock screen.</p>
+
+    <h2>6. Your Rights and Choices</h2>
+    <p>You are fully in control of your data:</p>
+    <ul>
+      <li><strong>Access &amp; review</strong> — all your data is visible within the App.</li>
+      <li><strong>Delete</strong> — you can clear your data through the App's settings, your device settings, or by uninstalling the App.</li>
+      <li><strong>No account required</strong> — ZenBrain does not require you to create an account or sign in.</li>
+    </ul>
+
+    <h2>7. Third-Party Services</h2>
+    <p>The current version of ZenBrain does not integrate any third-party analytics,
+    advertising, or data-sharing services.</p>
+
+    <div class="future-note">
+      <span class="label">Note on future versions</span>
+      <p>Future versions of ZenBrain may introduce optional features that rely on
+      third-party services, such as anonymous usage analytics or advertising, to help
+      us improve and support the App. If we add any such service, we will update this
+      Privacy Policy, clearly disclose what data is involved, and — where required by
+      law — request your consent before any data is collected. The sections below
+      describe how those features would work if and when they are introduced.</p>
+    </div>
+
+    <h3>7.1 Analytics (not active in the current version)</h3>
+    <p>If analytics are added in a future version, we may use a service such as
+    Google Analytics for Firebase to collect <strong>anonymous, aggregated</strong>
+    information — for example, which games are most played or how often the App crashes —
+    to improve stability and gameplay. This data would not identify you personally.
+    The relevant provider's policy would apply:</p>
+    <ul>
+      <li>Google / Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+    </ul>
+
+    <h3>7.2 Advertising (not active in the current version)</h3>
+    <p>If advertising is added in a future version, we may use a service such as
+    Google AdMob to display ads. Advertising providers may use device identifiers to
+    serve relevant ads. Where required, we would present a consent prompt and offer
+    options to limit personalized advertising. The relevant provider's policy would apply:</p>
+    <ul>
+      <li>Google AdMob: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">support.google.com/admob/answer/6128543</a></li>
+    </ul>
+
+    <h2>8. Data Transfers</h2>
+    <p>Because the current version does not transmit data off your device, no
+    international data transfer occurs. If future versions introduce services that
+    transfer data, we will update this policy accordingly.</p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time, for example when we add new
+    features. When we make material changes, we will update the "Last updated" date at
+    the top of this page and, where appropriate, notify you within the App. We encourage
+    you to review this page periodically.</p>
+
+    <h2>10. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy or how your information is
+    handled, please contact us:</p>
+
+    <div class="contact-box">
+      <p style="margin-bottom: 6px;"><strong>ZenBrain Support</strong></p>
+      <p style="margin-bottom: 6px;">Email: <a href="mailto:levanthuan.lion@gmail.com">levanthuan.lion@gmail.com</a></p>
+      <p style="margin-bottom: 0;">Developer: <strong>Norbit Studio</strong></p>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 ZenBrain. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
